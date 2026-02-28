@@ -1,0 +1,39 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Assignment-2", "Assignment-2", "{86453B3C-7B60-E02A-3D26-0E5F1F976828}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Roll a Ball Assignment 002058007", "Roll a Ball Assignment 002058007", "{1FEC96E1-8E13-C745-80C7-958ED67737D4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Assembly-CSharp-Editor", "Assignment-2\Roll a Ball Assignment 002058007\Assembly-CSharp-Editor.csproj", "{86EAD6A9-0ED8-71F7-678C-BC2D87599ADA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Assembly-CSharp", "Assignment-2\Roll a Ball Assignment 002058007\Assembly-CSharp.csproj", "{E32FC317-4BFB-EA1B-A7D1-F163F9EF5471}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{86EAD6A9-0ED8-71F7-678C-BC2D87599ADA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{86EAD6A9-0ED8-71F7-678C-BC2D87599ADA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{86EAD6A9-0ED8-71F7-678C-BC2D87599ADA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{86EAD6A9-0ED8-71F7-678C-BC2D87599ADA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E32FC317-4BFB-EA1B-A7D1-F163F9EF5471}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E32FC317-4BFB-EA1B-A7D1-F163F9EF5471}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E32FC317-4BFB-EA1B-A7D1-F163F9EF5471}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E32FC317-4BFB-EA1B-A7D1-F163F9EF5471}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{1FEC96E1-8E13-C745-80C7-958ED67737D4} = {86453B3C-7B60-E02A-3D26-0E5F1F976828}
+		{86EAD6A9-0ED8-71F7-678C-BC2D87599ADA} = {1FEC96E1-8E13-C745-80C7-958ED67737D4}
+		{E32FC317-4BFB-EA1B-A7D1-F163F9EF5471} = {1FEC96E1-8E13-C745-80C7-958ED67737D4}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {42EEA6FC-C06F-4E8A-A1E5-CCB6CE39456A}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,45 @@
+# ========================
+# Unreal Engine .gitignore
+# ========================
+
+# Build folders
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+Build/
+
+# Visual Studio / Rider files
+.vs/
+.vscode/
+*.sln
+*.suo
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+
+# macOS files
+.DS_Store
+*.xcworkspace
+*.xcodeproj
+
+# Large binary cache
+*.obb
+*.apk
+*.pdb
+
+# Compiled assets (auto-regenerated)
+DerivedDataCache/
+
+# Crashes and logs
+Saved/Crashes/
+Saved/Logs/
+Saved/Config/CrashReportClient/
+
+# Ignore auto-generated files
+*.generated.h
+*.gen.cpp
